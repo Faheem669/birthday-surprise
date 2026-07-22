@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Zoya ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div id="loader">
+
+    <div class="loader-heart">❤️</div>
+
+    <h2>Preparing Your Surprise...</h2>
+
+    <div class="loader-bar">
+
+        <span></span>
+
+    </div>
+
+</div>
+
+<div id="sky">
+
+    <div class="aurora"></div>
+
+    <div class="stars"></div>
+
+    <div class="shooting-stars">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+</div>
+
+<!-- Background -->
+
+<div class="background">
+
+<div class="stars"></div>
+
+<div class="stars stars2"></div>
+
+</div>
+
+<!-- Floating Hearts -->
+
+<div class="floating-hearts">
+
+<span>❤️</span>
+<span>💖</span>
+<span>💕</span>
+<span>💗</span>
+<span>💘</span>
+
+</div>
+
+<!-- ================= HERO ================= -->
+
+<section id="hero">
+
+<div class="hero-content">
+
+<h1>Happy Birthday</h1>
+
+<h2>Zoya ❤️</h2>
+
+<p>
+
+Someone made a beautiful surprise
+just for you...
+
+</p>
+
+<div class="gift-area">
+
+<div class="gift" id="gift">
+
+<div class="gift-lid"></div>
+
+<div class="gift-box">
+
+<div class="ribbon-v"></div>
+
+<div class="ribbon-h"></div>
+
+</div>
+
+</div>
+
+<button id="openBtn">
+
+🎁 Open Surprise
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= SURPRISE ================= -->
+
+<section id="surprise">
+
+<div class="book reveal-left" id="book">
+
+<div class="page">
+
+<h1>Dear Zoya ❤️</h1>
+
+<p id="typing"></p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= CAKE ================= -->
+
+<section id="cake" class="reveal-zoom">
+
+    <h2>🎂 Make a Wish 🎂</h2>
+
+    <div class="cake-box">
+
+        <div class="plate"></div>
+
+        <div class="cake-body">
+
+            <div class="icing"></div>
+
+            <div class="drip drip1"></div>
+            <div class="drip drip2"></div>
+            <div class="drip drip3"></div>
+
+            <div class="candle">
+
+                <div class="flame"></div>
+
+                <div class="smoke"></div>
+
+            </div>
+
+            <h3 id="wishMsg">✨ Wish Made! ✨</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= GALLERY ================= -->
+
+<section id="gallery" class="reveal">
+
+<h2>Beautiful Memories ❤️</h2>
+
+<div class="gallery">
+
+<div class="photo reveal">
+<img src="images/photo1.jpg" alt="">
+</div>
+
+<div class="photo reveal">
+<img src="images/photo2.jpg" alt="">
+</div>
+
+<div class="photo reveal">
+<img src="images/photo3.jpg" alt="">
+</div>
+
+<div class="photo reveal">
+<img src="images/photo4.jpg" alt="">
+</div>
+
+</div>
+
+</section>
+
+<!-- ========= LIGHTBOX ========= -->
+
+<div id="lightbox">
+
+    <span id="closeLightbox">&times;</span>
+
+    <button id="prevPhoto">&#10094;</button>
+
+    <img id="lightboxImg">
+
+    <button id="nextPhoto">&#10095;</button>
+
+</div>
+
+
+
+<!-- ================= MESSAGE ================= -->
+
+<section id="final" class="reveal">
+
+<div class="final-card">
+
+<h1>💖 Happy Birthday Once Again 💖</h1>
+
+<p>
+
+May Allah always bless you.
+
+May every smile stay on your face.
+
+May every dream become reality.
+
+Thank you for being such a wonderful best friend.
+
+Always stay happy.
+
+Always keep smiling.
+
+❤️
+
+— Faheem
+
+</p>
+
+</div>
+
+<div id="grandFinale">
+
+    <h1 id="finalTitle">
+        Happy Birthday Zoya ❤️
+    </h1>
+
+    <p id="credits">
+        Made with ❤️ by Faheem
+    </p>
+
+</div>
+
+<div id="balloons"></div>
+
+<div id="petals"></div>
+
+</section>
+
+
+
+<!-- Music -->
+
+
+<audio id="music" loop>
+
+<source src="music/hbd.mp3" type="audio/mpeg">
+
+</audio>
+
+<div id="musicPlayer">
+
+    <button id="playPause">▶</button>
+
+    <div class="playerInfo">
+
+        <div class="songInfo">
+
+            <img src="images/zoya.jpg" id="albumArt">
+
+            <div>
+
+                <h4 id="songTitle">Happy Birthday Zoya ❤️</h4>
+
+                <p id="artistName">From Faheem 💖</p>
+
+            </div>
+
+        </div>
+
+        <input
+            type="range"
+            id="progress"
+            value="0"
+            min="0"
+            max="100">
+        <div class="time">
+
+            <span id="currentTime">0:00</span>
+
+            <span id="duration">0:00</span>
+
+        </div>
+
+    </div>
+
+    
+
+    <input
+    type="range"
+    id="volume"
+    min="0"
+    max="1"
+    step="0.01"
+    value="1">
+
+</div>
+
+
+
+<!-- Confetti -->
+
+<div id="confetti"></div>
+
+
+
+<footer>
+
+Made with ❤️ by Faheem
+
+</footer>
+
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
